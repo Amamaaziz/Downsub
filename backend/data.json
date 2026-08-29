@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "huzaifa",
+      "email": "huzaifa@gmail.com",
+      "password_hash": "$2a$10$dMa2cnrD4seBa30KdoFs6eRmUM0jYbjZ9VEGPccnbKaiOkueuqAaa",
+      "plan": "free",
+      "created_at": "2026-08-29T18:10:06.930Z"
+    },
+    {
+      "id": 2,
+      "name": "huzaifa",
+      "email": "amamaazizchishtie@gmail.com",
+      "password_hash": "$2a$10$tS6p.oSZYzJ8xRGPaVg7wuSk1qveKdTIS5kRuHo8HBBxOkHTGxfH.",
+      "plan": "free",
+      "created_at": "2026-08-29T18:28:52.767Z"
+    }
+  ],
+  "nextId": 3
+}
